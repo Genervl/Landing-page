@@ -1,0 +1,8 @@
+{
+  "name": "NextApp Solutions",
+  "description": "Building Africa's Digital Talent. Delivering Technology That Works. A professional platform for digital skills, tech solutions, and AI innovation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
